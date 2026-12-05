@@ -73,7 +73,7 @@ Todo el código de `index.html` se escribió durante el hackathon. No usa librer
 | Nombre | Rol |
 |---|---|
 | María Magdalena Kcala Alvaro | Definición del problema, diseño de la solución, construcción con IA y presentación |
-| Pablo Adrian Zuniga Guaman | Validación del problema, pruebas de la solución y apoyo en la presentación |
+| Pablo Adrian Zuniga Guaman | Validación del problema y pruebas de la solución |
 
 ## 7. Demo (opcional)
 
