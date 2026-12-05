@@ -9,7 +9,7 @@
 
 - [x] La solución abre y completa su caso de uso principal **sin errores** (bases, art. 6.5).
 - [x] Hay un enlace para probarla y **seguirá disponible hasta el final del Demo Day** (6.2 y 6.4).
-- [ ] Agregué como miembro de este repositorio la cuenta de AECODE `construthon-aecode` (6.3).
+- [x] Agregué como miembro de este repositorio la cuenta de AECODE `construthon-aecode` (6.3).
 - [x] No hay claves, contraseñas ni datos personales en el repositorio **ni en su historial** (7.5).
 - [x] Usé solo datos de prueba o públicos (2.7).
 - [x] Declaré la IA que usé y los componentes reutilizados (secciones 3 y 5).
