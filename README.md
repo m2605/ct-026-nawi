@@ -23,8 +23,9 @@
 
 ## 2. Cómo probar la solución — criterio B (25 puntos)
 
-- **Enlace de prueba:** https://claude.ai/artifact/KrBzXwQ8f9ag5Xe2uXhyDS
-- **Acceso:** no requiere usuario ni clave para la ficha, el semáforo y el cálculo. Las funciones con IA (fotos y plan) usan la cuenta de Claude de quien abre el enlace. Si no hay cuenta, la app avisa y todo lo demás sigue funcionando.
+- **Enlace de prueba abierto, sin cuenta:** https://m2605.github.io/nawi/ (ficha, semáforo, alzado, alertas con normas, densidad de muros e informe para copiar). Se publica desde el repositorio público [m2605/nawi](https://github.com/m2605/nawi), que contiene solo esta página. El código de entrega vive aquí.
+- **Enlace con IA activada:** https://claude.ai/artifact/KrBzXwQ8f9ag5Xe2uXhyDS (el mismo `index.html`, más el análisis de fotos y el plan con Claude; pide iniciar sesión en Claude).
+- **Acceso:** no requiere usuario ni clave. En el enlace abierto, las funciones con IA se desactivan solas con un aviso y todo lo demás funciona igual.
 - **Caso de uso principal, paso a paso:**
   1. Abre el enlace y pulsa **«Probar caso de ejemplo: casa en riesgo»** (o llena tú la ficha de 13 preguntas).
   2. Mira el **alzado de la casa**: se dibuja con tus respuestas y marca con números cada punto de riesgo. A su lado aparece el **semáforo** y la lista de alertas, cada una con *Por qué*, *Fuente* y *Qué hacer*.
