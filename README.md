@@ -13,7 +13,7 @@
 - [x] No hay claves, contraseñas ni datos personales en el repositorio **ni en su historial** (7.5).
 - [x] Usé solo datos de prueba o públicos (2.7).
 - [x] Declaré la IA que usé y los componentes reutilizados (secciones 3 y 5).
-- [ ] Envié el formulario de entrega con el enlace de este repositorio.
+- [x] Envié el formulario de entrega con el enlace de este repositorio.
 
 ## 1. Problema e impacto — criterio A (25 puntos)
 
